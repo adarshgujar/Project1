@@ -35,4 +35,14 @@ sub_result=$((a + b))
 echo "The subtraction operation for given numbers is:" $sub_result
 echo "Subtraction operation complete."
 
+# multiplication  operation
+
+echo "multiplication Operation getting started"
+
+mul_result=$((a * b))
+
+echo "The multiplication operation for given numbers is:" $mul_result
+echo "multiplication operation complete."
+
+
 
