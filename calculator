@@ -23,6 +23,16 @@ echo "Addition Operation getting started"
 add_result=$((a + b))
 
 echo "The addition operation for given numbers is:" $add_result
-echo "operation complete."
- 
+echo "Addition operation complete."
+
+
+# Subtraction operation
+
+echo "Subtraction Operation getting started"
+
+sub_result=$((a + b))
+
+echo "The subtraction operation for given numbers is:" $sub_result
+echo "Subtraction operation complete."
+
 
