@@ -1,0 +1,28 @@
+#!/bin/bash
+
+################################################################
+# Author : Adarsh Sunil Gujar
+# Date : 24-2-26 
+
+# This file is created for Calculator operations
+###############################################################
+
+set -x
+set -e
+set -o pipeline
+
+# Variables
+
+a=2
+b=10
+
+# Addition operation
+
+echo "Addition Operation getting started"
+
+add_result=(($a + $b))
+
+echo "The addition operation for given numbers is:" $add_result
+echo "operation complete."
+ 
+
