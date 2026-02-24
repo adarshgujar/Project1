@@ -9,7 +9,7 @@
 
 set -x
 set -e
-set -o pipeline
+set -o pipefail
 
 # Variables
 
@@ -20,7 +20,7 @@ b=10
 
 echo "Addition Operation getting started"
 
-add_result=(($a + $b))
+add_result=$((a + b))
 
 echo "The addition operation for given numbers is:" $add_result
 echo "operation complete."
